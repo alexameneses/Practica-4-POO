@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1> PRÁCTICA 4:  Uso de Funciones en JavaScript</h1>
+    <h2> Alexa Ximena García Meneses</h2>
+    <!--SUMATORIA DE DOS NÚMEROS-->
+    <div id="practica">
+        <div class="principal">
+    <div class="tarjeta">
+        <b>Par o impar: </b> <br>
+    <label for="num1">Teclea el número:</label> <br>
+    <input type="number" id="tradn1"> <br>
+    <button onclick="esPar()">Calcular</button> <button onclick="borrarDatos()">Borrar</button> <br> <br>
+    <div id="resultado1"></div> <br>
+    </div>
+    
+   <div class="tarjeta">
+     <!--PARA LA FUNCIÓN ANÓNIMA Y CALCULAR FACTORIAL-->
+    <b>FACTORIAL DE UN NÚMERO</b> <br>
+    <label for="factorial">Teclea el número: </label> <br>
+    <input type="number" id="f"><br>
+    <button onclick="funcion()">Calcular</button><br>
+    <button onclick="borrarDatos()">Borrar</button><br><br>
+    <div id="resultado2"></div><br>
+   </div>
+
+   <!--Las clase "tarjeta" es para ayudar al diseño-->
+    <div class="tarjeta">
+        <!--PARA LA FUNCIÓN ARROW // CUADRADO DE UN NÚMERO-->
+    <b>CUADRADO DE UN NÚMERO: </b> <br>
+    <label for="CUADRADO">Teclea el número: </label> <br>
+    <input type="number" id="cuadrado"> <br>
+    <button id="boton">Calcular</button>
+    <button onclick="borrarDatos()">Borrar</button> <br><br>
+    <div id="resultado3"></div>
+    </div>
+
+    <div class="tarjeta">
+    <!--COMPARACIÓN DE FUNCIONES-->
+    <b>Comparar (5 al cuadrado) y combinar (número * 10)</b>
+    <button onclick="funcionTradicional(), anonima(), otroCuadrado() " >Comparar funciones</button> <br> 
+    <button onclick="borrarDatos()">Borrar</button> <br><br>
+    <div id="tradicional"></div>
+    <div id="anonima"></div>
+    <div id="arrow"></div>
+
+    <!--COMBINAR FUNCIONES-->
+    
+    <input type="number" id="numerox">
+    <button onclick="combinarFunciones()">Combinar funciones</button><br>
+    <div id="mostrarResultados"></div></div>
+        </div>
+    
+    
+    <!--RETO INTEGRADO #####################################-->
+   <div id="retox" class="lateral">
+    <p> <B>RETO ADICIONAL</B></p>
+     <button onclick="retoCalculadora()">Reto</button> <br>
+     <button onclick="borrarDatos()">Borrar</button> <br><br>
+    <div id="numeroReto"></div>
+    <div id="validaciones"></div>
+
+   </div>
+   </div>
+    
+</body>
+</html>

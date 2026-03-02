@@ -1,0 +1,63 @@
+h1, h2 {
+  color: rgb(83, 46, 94);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    background-color: rgb(245, 213, 251);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+#practica {
+    width: 90%;
+    background-color: rgb(254, 233, 253);
+    padding: 50px;
+    border-radius: 3cap;
+    display: flex;
+}
+.principal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    flex-direction: column;
+    width: 75%;
+    align-items: center;
+
+}
+.tarjeta {
+    height: 190px;
+    background-color: #e8d4eb;
+    padding: 20px;
+    border-radius: 15px;
+
+}
+.tarjeta input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+.tarjeta button {
+    width: 100%;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.lateral {
+    padding: 20px;
+    width:25%;
+    background-color: rgb(255, 197, 241);
+    border-radius: 15px;
+}
+.lateral button {
+    background-color: rgb(128, 21, 155);
+    border-radius: 7cap;
+    border-color: rgb(128, 21, 155);
+    color: aliceblue;
+    width: 100%
+}
+input {
+    border-radius: 1rcap;
+    border: white;
+}
